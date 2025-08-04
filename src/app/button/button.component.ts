@@ -1,5 +1,5 @@
 import { Component } from '@angular/core';
-import { ButtonHighlightDirective } from '../button-highlight.directive';
+import { ButtonHighlightDirective } from '../directives/button-highlight.directive';
 
 @Component({
   selector: 'app-button',

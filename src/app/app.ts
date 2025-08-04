@@ -1,9 +1,9 @@
 import { Component } from '@angular/core';
-import { ButtonComponent } from "./button/button.component";
+import { CustomPipe } from './custom.pipe';
 
 @Component({
   selector: 'app-root',
-  imports: [ButtonComponent],
+  imports: [CustomPipe],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
